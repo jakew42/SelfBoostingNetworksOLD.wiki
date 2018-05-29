@@ -2,4 +2,4 @@ Welcome to the SelfBoostingNetworks wiki!
 
 I made a picture.
 
-![](https://imgur.com/a/zK6pyyZ)
+![](https://i.imgur.com/2k1NRTn.png)
